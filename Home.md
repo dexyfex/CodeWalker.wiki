@@ -2,7 +2,7 @@
 
 ## Getting started
 
-For now, please refer to the [Readme](../../blob/master/README.md).
+For now, please refer to the [Readme](../blob/master/README.md).
 
 
 ## Contributing to this wiki
